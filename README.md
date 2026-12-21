@@ -223,3 +223,11 @@ Durante esta práctica hemos conseguido evolucionar nuestro programa inicial has
 Uno de los aspectos en los que más hemos trabajado ha sido la gestión de memoria, ya que nos ha obligado a entender mejor el funcionamiento de FreeRTOS y a revisar la manera en la que utilizábamos las colas, las pilas y las estructuras de ArduinoJson.
 
 También hemos aprendido que conseguir un robot más rápido no consiste únicamente en aumentar la velocidad de los motores, sino en encontrar un equilibrio entre velocidad, estabilidad y capacidad de recuperación.
+
+## 11. Extras
+Además de todo lo implementado, hemos montado nuestro propio circuito en casa para poder realizar pruebas de funcionamiento. Para que funcionase en casa hemos definido un mecanismo que diferencia la conexion, el macanismo necesario para conectarse en casa o el macnismo para conectarnos a eduroam. A continuacion podemos ver un video del coche corriendo en el circuito de casa
+
+
+
+https://github.com/user-attachments/assets/cb115bb3-4db0-41a2-b59c-9511fd512f3e
+
