@@ -1,0 +1,6 @@
+#define EAP_ANONYMOUS_IDENTITY 
+#define EAP_IDENTITY 
+#define EAP_PASSWORD 
+#define EAP_USERNAME 
+
+#define HOME_PWD 
