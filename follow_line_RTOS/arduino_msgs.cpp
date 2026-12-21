@@ -68,22 +68,6 @@ void send_visible_line(float value) {
     send_and_serialize(json);
 }
 
-// // --------------------- ES DEBUG LUEGO HAY QUE BORRARLO -------------------
-// void send_debug_stack(const char* task, uint16_t free_stack, uint16_t total_stack) {
-
-//     JsonDocument json;
-
-//     json["action"] = "DEBUG_STACK";
-//     json["task"] = task;
-//     json["free"] = free_stack;
-//     json["used"] = total_stack - free_stack;
-
-//     serializeJson(json, Serial);
-//     Serial.println();
-// }
-// // -------------------------------------------------------------------------
-
-
 void wait_connected() {
     bool not_connected = true;
     while (not_connected) {
